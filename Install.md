@@ -8,4 +8,4 @@ Please run this command (Unix systems):
 
 `wget https://raw.githubusercontent.com/jagusiak/lotterysubmitter/master/install.sh -O aw_lotterysubmitter.sh && sh aw_lotterysubmitter.sh && rm aw_lotterysubmitter.sh`
 
-Your version of  is installed in directory lotterysubmitter/
+Your version is installed in directory lotterysubmitter/
